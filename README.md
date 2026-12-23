@@ -5,7 +5,7 @@ Installers for Dental Comms, the office messaging program for dental practices, 
 **Download the newest version:** [Releases](https://github.com/TasinaTech/dentalcomms-releases/releases/latest).
 Take `DentalComms-Setup-<version>.exe` (the installer). The `DentalComms-<version>-windows-x64.zip` is a portable copy that runs without installing.
 
-Dental Comms needs a licence key. Support: support@tasina.tech,
+Dental Comms needs a license key. Support: support@tasina.tech,
 https://tasina.tech.
 
 ## What else is here
